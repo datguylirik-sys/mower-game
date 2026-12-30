@@ -7,7 +7,7 @@ A ride-on mower, a tiny planet, and a sun that never moves. Drive round the worl
 ## [Download for Windows](../../releases/latest/download/Mower-Windows.zip)
 
 1. Unpack the whole ZIP into a folder.
-2. Start `Sundial.exe`. Sundial is the game's working title.
+2. Start `Sundial.exe` in the `Windows` folder. Sundial is the game's working title.
 3. **W** drives, **A** and **D** steer, **B** starts the blades, **F** gets you off the tractor.
 
 Windows may say it protected your PC, because the game is not signed by a company it knows. If you trust it, choose **More info**, then **Run anyway**.
